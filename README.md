@@ -349,13 +349,11 @@ BCA Student
 
 Assam down town University
 
-Cyber Security Intern @ CodeAlpha
+Cyber Security 
 
 ---
 
-# 🙏 Acknowledgement
 
-Special thanks to **CodeAlpha** for providing the opportunity to gain practical experience in cybersecurity, network monitoring, and intrusion detection through hands-on projects.
 
 ---
 
